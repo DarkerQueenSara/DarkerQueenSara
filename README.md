@@ -7,7 +7,7 @@ I earned my bachelor's degree in computer science from Faculdade de Ciências da
 
 I also hold a master's degree in computer science from Instituto Superior Técnico, where I learned the fundamentals and advanced topics of game development, prototyping, and user experience. I has also worked as a monitor for Verão na ULisboa, a summer program that teaches high school students how to create their own games using Gamemaker Studio 2.
 
-In my professional career I did full stack development for Collab’s OneAgentWeb suite of web applications. I was focused more on the front-end, but I interacted with almost all aspects of web development, and learned how to work in an environment using Gitflow and CI/CD practices.
+In my professional career I did full stack development for Collab’s OneAgentWeb suite of web applications. I was focused more on the front-end, but I interacted with almost all aspects of web development, and learned how to work in an environment using Gitflow and CI/CD practices Azure DevOps.
 
 In the front-end, I developed my HTML/JS/CSS skills, interacted with a code base heavy on jQuery and Bootstrap, and overhauled the web content so it was Web Content Accessibility Guidelines (WCAG) Level A compliant, rewriting the entire project to be keyboard-navigable, using proper HTML syntax and ARIA tools and replacing non-accessible third-party plugins with my own implementations. Was working on Level AA on my departure.
 
@@ -24,21 +24,28 @@ I've been on a break from work where I created a portfolio from scratch to teach
 [![Itch.io](https://img.shields.io/badge/itch.io-%23FF0B34.svg?logo=Itch.io&logoColor=white)](https://darkqueensara.itch.io/)
 
 # 💻 Tech Stack:
+[![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff)](#)
 [![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?logo=angular&logoColor=white)](#)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=fff)](#)
 [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)
 [![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
 [![Godot Engine](https://img.shields.io/badge/Godot-%23FFFFFF.svg?logo=godot-engine)](#)
 [![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
 [![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)](#)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
-[![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=fff)](#) 
+[![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=fff)](#)
+[![jQuery](https://img.shields.io/badge/jQuery-0769AD?logo=jquery&logoColor=fff)](#)
 [![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff)](#)
 [![JSON](https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff)](#)
 [![LaTeX](https://img.shields.io/badge/LaTeX-00A0A0?logo=latex&logoColor=fff)](#)
 [![Node.js](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)](#)
+[![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)](#)
 [![npm](https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff)](#)
 [![NuGet](https://img.shields.io/badge/NuGet-004880?logo=nuget&logoColor=fff)](#)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+[![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
+[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=173647)](#)
 [![Unity](https://img.shields.io/badge/Unity-%23000000.svg?logo=unity&logoColor=white)](#)
 [![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=fff)](#) 
           
