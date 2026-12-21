@@ -1,17 +1,23 @@
 # About Me 👋
+I am a game designer, programmer and writer.
 
-Sara Marques is a game designer, programmer and writer.
+At Game Dev Técnico, Instituto Superior Técnico's game development association, I collaborated with dozens of devs in over 30 game jams as a game designer and programmer, using various tools and platforms, such as Unity, Unreal Engine and Godot. Through this I earned experience in game design, human machine interfaces, and visual/audio feedback.
 
-At Game Dev Técnico, Instituto Superior Técnico's game development association, she collaborated with dozens of devs in over 30 game jams as a game designer and programmer, using various tools and platforms, such as Unity, Unreal Engine and Godot. Through this she earned experience in game design, human machine interfaces, and visual/audio feedback.
+I earned my bachelor's degree in computer science from Faculdade de Ciências da Universidade de Lisboa, where I learned the fundamentals of software development, object-oriented programming, functional programming and learned Java, Python, HTML, Javascript, Typescript/Angular, SQL and had contact with many other programming languages and aspects of software engineering.
 
-She earned her bachelor's degree in computer science from Faculdade de Ciências da Universidade de Lisboa, where she learned the fundamentals of software development and learned Java, Python, HTML, Javascript, and had contact with many other programming languages and aspects of software engineering.
+I also hold a master's degree in computer science from Instituto Superior Técnico, where I learned the fundamentals and advanced topics of game development, prototyping, and user experience. I has also worked as a monitor for Verão na ULisboa, a summer program that teaches high school students how to create their own games using Gamemaker Studio 2.
 
-She also holds a master's degree in computer science from Instituto Superior Técnico, where she learned the fundamentals and advanced topics of game development, prototyping, and user experience. She has also worked as a monitor for Verão na ULisboa, a summer program that teaches high school students how to create their own games using Gamemaker Studio 2. 
+In my professional career I did full stack development for Collab’s OneAgentWeb suite of web applications. I was focused more on the front-end, but I interacted with almost all aspects of web development, and learned how to work in an environment using Gitflow and CI/CD practices.
 
-In her professional career she did frontend development for Collab’s OneAgentWeb suite of web applications, primarily working with HTML, JS and CSS.
-She overhauled the web content so it was Web Content Accessibility Guidelines (WCAG) Level A compliant, rewriting the entire project to be keyboard-navigable, using proper HTML syntax and ARIA tools and replacing non-accessible third-party plugins with my own implementations. Also worked with Vue, CSHTML, Jest, CKEditor and the Salesforce API.
+In the front-end, I developed my HTML/JS/CSS skills, interacted with a code base heavy on jQuery and Bootstrap, and overhauled the web content so it was Web Content Accessibility Guidelines (WCAG) Level A compliant, rewriting the entire project to be keyboard-navigable, using proper HTML syntax and ARIA tools and replacing non-accessible third-party plugins with my own implementations. Was working on Level AA on my departure.
 
-She is passionate, creative, and adaptable, with strong technical, communication, and problem-solving skills. She aims to pursue a career where she can apply her creativity and continue to challenge herself.
+I also worked with Vue, created and ran automated tests using Jest, and led an upgrade from CKEditor 4 to 5.
+
+On the backend, worked on a project running on an ASP.NET MVC pattern. Had experience with NuGet package managing, debugging code using RESTful APIs (documented on Swagger), and querying an SQL database.
+
+I am passionate, creative, and adaptable, with strong technical, communication, and problem-solving skills. I aim to pursue a career where I can apply my creativity and continue to challenge myself.
+
+I've been on a break from work where I created a portfolio from scratch to teach myself React and Next.js. I'm eager to find work right now, as I'm looking for a project to really dig in.
 
 # 🌐 Socials:
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/saramarquesgamedev/) 
